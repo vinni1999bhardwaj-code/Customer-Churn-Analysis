@@ -26,7 +26,7 @@ The complete analytical workflow, including data validation, exploratory analysi
 
 📄 [Access Raw Dataset](Churn_Modelling.csv)
 
-🗄️ [Explore SQL Analysis Repository](https://github.com/vinni1999bhardwaj-code/SQL-Projects)
+🗄️ [Explore SQL Analysis Repository](https://github.com/vinni1999bhardwaj-code/Customer-Churn-SQL-Analysis)
 
 ---
 
@@ -134,7 +134,7 @@ This Power BI dashboard serves as the visual reporting layer of the project.
 
 Detailed customer churn insights, business findings, and strategic recommendations were generated during the SQL analysis phase and can be accessed below:
 
-🔗 [Explore Full SQL Analysis Repository](https://github.com/vinni1999bhardwaj-code/SQL-Projects/tree/main/Customer-Churn-SQL-Analysis)
+🔗 [Explore Full SQL Analysis Repository](https://github.com/vinni1999bhardwaj-code/Customer-Churn-SQL-Analysis)
 
 ---
 
